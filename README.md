@@ -1,6 +1,6 @@
 # 🏗 Scaffold-Eth Typescript
 
-# NOTE!  
+# NOTE: Use Scaffold-Eth-2  
 
 ### Pease use https://github.com/scaffold-eth/scaffold-eth-2 for a modern v2 version of scaffold-eth-typescript!  It has been entire rebuilt with typescript from the ground up!
 
